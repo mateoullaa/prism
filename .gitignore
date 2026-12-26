@@ -1,0 +1,21 @@
+.env
+data/real_alerts/
+*.real.json
+# Raw, non-anonymized alert captures (real company data) live directly under data/
+data/*_real.json
+metrics/
+chroma_db/
+*.csv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# settings.local.json = overrides personales no compartidos
+.claude/settings.local.json
+# Internal context (people, company, infra) — local only, not for the public repo
+docs/CONTEXT.md
